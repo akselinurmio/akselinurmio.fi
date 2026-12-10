@@ -28,3 +28,7 @@ To update the portrait photo, replace `frontend/scripts/akseli.jpg` and run `npm
 ## Functions environment variables
 
 `functions/message.ts` requires `CONTACT_EMAIL`, `RESEND_API_KEY`, and `TURNSTILE_SECRET_KEY`. For local development, these go in `.dev.vars` (gitignored).
+
+## Commits
+
+Do not add Co-Authored-By, Claude-Session or other attribution lines to commit messages or PR descriptions.
