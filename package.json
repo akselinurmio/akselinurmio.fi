@@ -16,9 +16,9 @@
     "generate-images": "node frontend/scripts/generate-images.ts"
   },
   "dependencies": {
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@cloudflare/workers-types": "^5.20261223.1",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.66.1",
     "@types/cloudflare-turnstile": "^0.2.2",
     "@types/node": "^26.6.6",
     "concurrently": "^10.0.7",
