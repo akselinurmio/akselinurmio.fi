@@ -23,7 +23,7 @@
     "@types/node": "^26.6.6",
     "concurrently": "^10.0.7",
     "playwright": "^1.52.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.3",
     "typescript": "^7.0.2",
     "wrangler": "^4.177.0",
     "zod": "^4.6.7"
